@@ -1,0 +1,6 @@
+Metric,Value,Interpretation
+Baseline R² (Real→Real),0.8051,โมเดลฝึกด้วยข้อมูลจริง ทดสอบด้วยข้อมูลจริง
+TSTR R² (Syn→Real),0.5628,โมเดลฝึกด้วยข้อมูลสังเคราะห์ ทดสอบด้วยข้อมูลจริง
+Utility Score (%),69.90%,ประสิทธิภาพของข้อมูลสังเคราะห์เทียบกับข้อมูลจริง
+Performance Gap,0.2423,ความแตกต่างระหว่าง Baseline กับ TSTR
+Quality Assessment,🟡 Fair,คุณภาพโดยรวมของข้อมูลสังเคราะห์
